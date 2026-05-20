@@ -1,0 +1,7 @@
+/* style/Html5ViPage.css */
+.mstrmojo-GalleryList .item.GlobalWatermark > div {
+    background-image: url(icon.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}

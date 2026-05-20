@@ -1,0 +1,10 @@
+<visualizations>
+  <visualization-list name="ajax" show-in-web="true" view-mode="51">
+    <visualization
+      id="GlobalWatermark"
+      desc="Global Watermark"
+      is-mojo="true"
+      scope="18"
+      style-name="GlobalWatermark"/>
+  </visualization-list>
+</visualizations>
